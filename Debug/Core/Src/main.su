@@ -1,0 +1,11 @@
+../Core/Src/main.c:84:13:SIM_EnableCycleCounter	4	static
+../Core/Src/main.c:91:13:SIM_InitWaveform	24	static
+../Core/Src/main.c:108:16:SIM_Checksum	24	static
+../Core/Src/main.c:120:17:SIM_EncodeSampleMv	24	static
+../Core/Src/main.c:137:17:SIM_BuildPacket	136	static
+../Core/Src/main.c:163:13:SIM_ProcessTx	32	static
+../Core/Src/main.c:214:5:main	8	static
+../Core/Src/main.c:262:6:SystemClock_Config	96	static
+../Core/Src/main.c:312:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:347:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:389:6:Error_Handler	4	static,ignoring_inline_asm
